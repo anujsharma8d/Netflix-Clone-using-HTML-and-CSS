@@ -1,0 +1,64 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="profiles-core-small">
+
+    <!-- First Profile Card -->
+    <rect x="9.6" y="9.6" width="34.8" height="34.8" rx="4.8"
+      fill="url(#card1Gradient)" />
+
+    <!-- Eyes -->
+    <circle cx="16.5" cy="21.9" r="2.1" fill="url(#faceGradient)" />
+    <circle cx="37.5" cy="21.9" r="2.1" fill="url(#faceGradient)" />
+
+    <!-- Smile -->
+    <path d="M23.6 29.45C24.45 29.91 27.08 30.97 30.64 30.97C34.19 30.97 36.82 29.91 37.6 29.45"
+      stroke="url(#faceGradient)" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Second Profile Card -->
+    <rect x="27.6" y="27.6" width="34.8" height="34.8" rx="4.8"
+      fill="url(#card2Gradient)" />
+
+    <!-- Eyes -->
+    <circle cx="34.5" cy="39.9" r="2.1" fill="url(#face2Gradient)" />
+    <circle cx="55.5" cy="39.9" r="2.1" fill="url(#face2Gradient)" />
+
+    <!-- Smile -->
+    <path d="M41.8 47.6C42.6 48.07 45.23 49.12 48.78 49.12C52.34 49.12 54.97 48.07 55.75 47.6"
+      stroke="url(#face2Gradient)" stroke-width="1.8" stroke-linecap="round"/>
+
+  </g>
+
+  <defs>
+    <!-- Card 1 Gradient -->
+    <radialGradient id="card1Gradient" cx="0" cy="0" r="1"
+      gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(40 15) rotate(135) scale(40)">
+      <stop stop-color="#99421D"/>
+      <stop offset="0.5" stop-color="#7D1845"/>
+      <stop offset="1" stop-color="#59216E"/>
+    </radialGradient>
+
+    <!-- Card 2 Gradient -->
+    <radialGradient id="card2Gradient" cx="0" cy="0" r="1"
+      gradientUnits="userSpaceOnUse"
+      gradientTransform="translate(60 30) rotate(135) scale(50)">
+      <stop stop-color="#EF7744"/>
+      <stop offset="0.5" stop-color="#E50914"/>
+      <stop offset="1" stop-color="#792A95"/>
+    </radialGradient>
+
+    <!-- Face Gradient 1 -->
+    <radialGradient id="faceGradient" cx="0" cy="0" r="1"
+      gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFDCCC"/>
+      <stop offset="1" stop-color="#E4A1FA"/>
+    </radialGradient>
+
+    <!-- Face Gradient 2 -->
+    <radialGradient id="face2Gradient" cx="0" cy="0" r="1"
+      gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDF6F6"/>
+      <stop offset="1" stop-color="#E4A1FA"/>
+    </radialGradient>
+
+  </defs>
+</svg>
